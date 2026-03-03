@@ -1,6 +1,6 @@
 import { useState, useMemo, useCallback, useEffect } from 'react'
 import { RouteShell } from '../routes/RouteShell'
-import { colors, spacing, typography } from '../design-system/tokens'
+import { colors, spacing } from '../design-system/tokens'
 import { jobs, getUniqueLocations, type Job } from '../data/jobs'
 import { JobCard } from '../components/jobs/JobCard'
 import { JobModal } from '../components/jobs/JobModal'
@@ -115,7 +115,7 @@ export function DashboardPage() {
     setShowOnlyMatches(prev => !prev)
   }, [])
 
-  const handleStatusChange = useCallback((jobId: string, status: JobStatus) => {
+  const handleStatusChange = useCallback((_jobId: string, status: JobStatus) => {
     setToastMessage(`Status updated: ${status}`)
     setShowToast(true)
   }, [])

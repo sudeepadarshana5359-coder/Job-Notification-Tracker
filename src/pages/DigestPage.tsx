@@ -6,7 +6,6 @@ import { getPreferences, hasPreferences } from '../utils/preferences'
 import type { UserPreferences } from '../utils/preferences'
 import {
   getTodayDigest,
-  hasTodayDigest,
   generateDigest,
   saveDigest,
   copyDigestToClipboard,

@@ -8,8 +8,7 @@ import {
   clearTestStatus,
   getCheckedCount,
   getTotalCount,
-  areAllTestsPassed,
-  isTestItemChecked
+  areAllTestsPassed
 } from '../utils/testChecklist'
 
 export function TestChecklistPage() {

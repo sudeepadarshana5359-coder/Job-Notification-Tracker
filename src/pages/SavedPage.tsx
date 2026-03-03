@@ -39,7 +39,7 @@ export function SavedPage() {
     setSavedJobIds(getSavedJobIds())
   }, [])
 
-  const handleStatusChange = useCallback((jobId: string, status: JobStatus) => {
+  const handleStatusChange = useCallback((_jobId: string, status: JobStatus) => {
     setToastMessage(`Status updated: ${status}`)
     setShowToast(true)
   }, [])
